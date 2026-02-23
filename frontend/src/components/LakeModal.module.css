@@ -1,0 +1,255 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background: rgba(6, 12, 26, 0.88);
+  backdrop-filter: blur(10px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  animation: fadeIn 0.2s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.modal {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  width: 100%;
+  max-width: 740px;
+  max-height: 90vh;
+  overflow-y: auto;
+  animation: slideUp 0.3s ease;
+}
+
+@keyframes slideUp {
+  from { transform: translateY(40px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 28px 32px;
+  border-bottom: 1px solid var(--border);
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.subtitle {
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 4px;
+  font-family: 'Space Mono', monospace;
+}
+
+.headerRight {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.peakRisk {
+  font-size: 26px;
+  font-weight: 800;
+  font-family: 'Space Mono', monospace;
+}
+
+.close {
+  width: 36px; height: 36px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: none;
+  color: var(--muted);
+  cursor: pointer;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.close:hover {
+  border-color: var(--cyan);
+  color: var(--cyan);
+}
+
+.body {
+  padding: 28px 32px;
+}
+
+.metaGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-bottom: 28px;
+}
+
+.metaItem {
+  background: var(--card);
+  border-radius: 14px;
+  padding: 16px;
+}
+
+.metaLabel {
+  font-size: 12px;
+  color: var(--muted);
+  font-family: 'Space Mono', monospace;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.metaValue {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.sectionLabel {
+  font-size: 12px;
+  color: var(--muted);
+  font-family: 'Space Mono', monospace;
+  letter-spacing: 1px;
+  margin-bottom: 14px;
+  text-transform: uppercase;
+}
+
+.timeline {
+  display: flex;
+  gap: 5px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  margin-bottom: 20px;
+}
+
+.timelineDay {
+  flex: 1;
+  min-width: 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+
+.barWrap {
+  width: 100%;
+  height: 80px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.bar {
+  width: 100%;
+  border-radius: 5px 5px 0 0;
+  cursor: pointer;
+  min-height: 6px;
+  transition: opacity 0.2s;
+}
+
+.bar:hover {
+  opacity: 0.75;
+}
+
+.dayNum {
+  font-size: 9px;
+  color: var(--muted);
+  font-family: 'Space Mono', monospace;
+}
+
+.weatherRow {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.weatherItem {
+  background: var(--card);
+  border-radius: 12px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 16px;
+}
+
+.weatherItem strong {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.weatherItem span {
+  font-size: 11px;
+  color: var(--muted);
+  font-family: 'Space Mono', monospace;
+}
+
+.alertItem {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 16px;
+  background: var(--card);
+  border-radius: 12px;
+  margin-bottom: 10px;
+  gap: 12px;
+}
+
+.alertTitle {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.alertDesc {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.alertTime {
+  font-size: 11px;
+  color: var(--muted);
+  margin-top: 4px;
+  font-family: 'Space Mono', monospace;
+}
+
+.alertBadge {
+  padding: 4px 12px;
+  border-radius: 8px;
+  font-size: 11px;
+  font-weight: 700;
+  font-family: 'Space Mono', monospace;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.alertBadge.high {
+  background: rgba(255, 59, 59, 0.15);
+  color: var(--emergency);
+}
+
+.alertBadge.medium {
+  background: rgba(255, 215, 0, 0.15);
+  color: var(--watch);
+}
+
+.alertBadge.low {
+  background: rgba(0, 136, 255, 0.15);
+  color: var(--cyan);
+}
+
+@media (max-width: 600px) {
+  .header { padding: 20px; }
+  .body { padding: 20px; }
+  .metaGrid { grid-template-columns: 1fr; }
+  .weatherRow { grid-template-columns: 1fr 1fr; }
+}

@@ -1,0 +1,21 @@
+lake_id,name,latitude,longitude,state,basin,area_km2,elevation_m
+IND_GL_001,South Lhonak Lake,27.93,88.21,Sikkim,Teesta,1.36,5200
+IND_GL_002,Shako Cho Lake,32.67,78.55,Himachal Pradesh,Indus,0.41,4850
+IND_GL_003,Satopanth Tal,30.73,79.32,Uttarakhand,Alaknanda,0.19,4600
+IND_GL_004,Vasuki Tal,30.77,79.36,Uttarakhand,Alaknanda,0.23,4880
+IND_GL_005,Chandratal Lake,32.48,77.62,Himachal Pradesh,Chenab,0.49,4300
+IND_GL_006,Gurudongmar Lake,28.03,88.71,Sikkim,Teesta,1.18,5150
+IND_GL_007,Tso Moriri,32.98,78.27,Ladakh,Indus,28.0,4522
+IND_GL_008,Tso Kar,33.31,78.0,Ladakh,Indus,22.0,4530
+IND_GL_009,Hemkund Lake,30.73,79.61,Uttarakhand,Alaknanda,0.12,4329
+IND_GL_010,Chandra Tal Glacier Lake,32.47,77.6,Himachal Pradesh,Chenab,0.33,4400
+IND_GL_011,Kedarnath Tal,30.74,79.07,Uttarakhand,Mandakini,0.15,4700
+IND_GL_012,Ralam Glacier Lake,30.18,80.02,Uttarakhand,Gori Ganga,0.21,5000
+IND_GL_013,Milam Glacier Lake,30.44,80.08,Uttarakhand,Gori Ganga,0.38,5100
+IND_GL_014,Pangong Tso (Indian Part),33.7,78.85,Ladakh,Indus,134.0,4250
+IND_GL_015,Zanskar Glacier Lake,33.43,77.2,Ladakh,Zanskar,0.27,5100
+IND_GL_016,Drang Drung Glacier Lake,33.85,77.11,Ladakh,Zanskar,0.44,5300
+IND_GL_017,Samiti Lake,27.35,88.17,Sikkim,Teesta,0.09,4200
+IND_GL_018,Sheshnag Lake,34.08,75.31,Jammu & Kashmir,Jhelum,1.1,3590
+IND_GL_019,Gangabal Lake,34.4,74.86,Jammu & Kashmir,Sindh,1.62,3570
+IND_GL_020,Kolahoi Glacier Lake,34.09,75.26,Jammu & Kashmir,Lidder,0.31,4700
